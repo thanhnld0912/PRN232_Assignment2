@@ -1,0 +1,42 @@
+﻿using BusinessObjects;
+using DataAccessObjects;
+using Microsoft.AspNetCore.Mvc;
+using Microsoft.AspNetCore.Mvc.RazorPages;
+using Microsoft.EntityFrameworkCore;
+using Services;
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Threading.Tasks;
+
+namespace NguyenHuuAnhTuan_DE180647_AS02.Pages.NewsArticles
+{
+    public class HistoryModel : PageModel
+    {
+        private readonly INewsArticleService _newsArticleService;
+
+        public HistoryModel(INewsArticleService context)
+        {
+            _newsArticleService = context;
+        }
+
+        public IList<NewsArticle> NewsArticle { get; set; } = default!;
+
+            public async Task OnGetAsync()
+            {
+                short userId = (short?)HttpContext.Session.GetInt32("UserId") ?? 0;
+
+                if (userId > 0)
+                {
+                    // Get all articles and filter by the current user's ID
+                    var allArticles = _newsArticleService.GetNewsArticles();
+                    NewsArticle = allArticles.Where(article => article.CreatedById == userId).ToList();
+                }
+                else
+                {
+                    // If no user is logged in or invalid user ID, return empty list
+                    NewsArticle = new List<NewsArticle>();
+                }
+            }
+        }
+}

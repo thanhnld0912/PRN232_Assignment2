@@ -1,0 +1,122 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Threading.Tasks;
+using Microsoft.AspNetCore.Http;
+using Microsoft.AspNetCore.Mvc;
+using Microsoft.EntityFrameworkCore;
+using BusinessObjects;
+using DataAccessObjects;
+
+namespace FuNewsManagementAPI.Controllers
+{
+    [Route("api/[controller]")]
+    [ApiController]
+    public class SystemAccountsController : ControllerBase
+    {
+        private readonly FuNewsManagementContext _context;
+
+        public SystemAccountsController(FuNewsManagementContext context)
+        {
+            _context = context;
+        }
+
+        // GET: api/SystemAccounts
+        [HttpGet]
+        public async Task<ActionResult<IEnumerable<SystemAccount>>> GetSystemAccounts()
+        {
+            return await _context.SystemAccounts.ToListAsync();
+        }
+
+        // GET: api/SystemAccounts/5
+        [HttpGet("{id}")]
+        public async Task<ActionResult<SystemAccount>> GetSystemAccount(short id)
+        {
+            var systemAccount = await _context.SystemAccounts.FindAsync(id);
+
+            if (systemAccount == null)
+            {
+                return NotFound();
+            }
+
+            return systemAccount;
+        }
+
+        // PUT: api/SystemAccounts/5
+        // To protect from overposting attacks, see https://go.microsoft.com/fwlink/?linkid=2123754
+        [HttpPut("{id}")]
+        public async Task<IActionResult> PutSystemAccount(short id, SystemAccount systemAccount)
+        {
+            if (id != systemAccount.AccountID)
+            {
+                return BadRequest();
+            }
+
+            _context.Entry(systemAccount).State = EntityState.Modified;
+
+            try
+            {
+                await _context.SaveChangesAsync();
+            }
+            catch (DbUpdateConcurrencyException)
+            {
+                if (!SystemAccountExists(id))
+                {
+                    return NotFound();
+                }
+                else
+                {
+                    throw;
+                }
+            }
+
+            return NoContent();
+        }
+
+        // POST: api/SystemAccounts
+        // To protect from overposting attacks, see https://go.microsoft.com/fwlink/?linkid=2123754
+        [HttpPost]
+        public async Task<ActionResult<SystemAccount>> PostSystemAccount(SystemAccount systemAccount)
+        {
+            _context.SystemAccounts.Add(systemAccount);
+            try
+            {
+                await _context.SaveChangesAsync();
+            }
+            catch (DbUpdateException)
+            {
+                if (SystemAccountExists(systemAccount.AccountID))
+                {
+                    return Conflict();
+                }
+                else
+                {
+                    throw;
+                }
+            }
+
+            return CreatedAtAction("GetSystemAccount", new { id = systemAccount.AccountID }, systemAccount);
+        }
+
+        // DELETE: api/SystemAccounts/5
+        [HttpDelete("{id}")]
+        public async Task<IActionResult> DeleteSystemAccount(short id)
+        {
+            var systemAccount = await _context.SystemAccounts.FindAsync(id);
+            if (systemAccount == null)
+            {
+                return NotFound();
+            }
+
+            _context.SystemAccounts.Remove(systemAccount);
+            await _context.SaveChangesAsync();
+
+            return NoContent();
+        }
+
+        private bool SystemAccountExists(short id)
+        {
+            return _context.SystemAccounts.Any(e => e.AccountID == id);
+        }
+    }
+}

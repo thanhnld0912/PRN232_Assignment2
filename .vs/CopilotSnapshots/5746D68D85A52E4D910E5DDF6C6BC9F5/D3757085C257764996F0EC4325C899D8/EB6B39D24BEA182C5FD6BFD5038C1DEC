@@ -1,0 +1,60 @@
+﻿@page
+@model ASM1.Pages.IndexModel
+@{
+    ViewData["Title"] = "Home page";
+}
+
+<div class="text-center">
+    <h1 class="display-4">Welcome to News Management</h1>
+
+    @if (User.Identity.IsAuthenticated)
+    {
+        <p>Welcome, @User.Identity.Name!</p>
+        <a asp-page="/Index" asp-page-handler="Logout" class="btn btn-warning">Logout</a>
+    }
+    else
+    {
+        <div class="row justify-content-center">
+            <div class="col-md-6">
+                <div class="card">
+                    <div class="card-header">
+                        <h4>Sign In</h4>
+                    </div>
+                    <div class="card-body">
+                        @if (!string.IsNullOrEmpty(Model.ErrorMessage))
+                        {
+                            <div class="alert alert-danger">
+                                @Model.ErrorMessage
+                            </div>
+                        }
+
+                        <form method="post" asp-page-handler="Login">
+                            <div class="mb-3">
+                                <label asp-for="Email" class="form-label">Email:</label>
+                                <input asp-for="Email" type="email" class="form-control" placeholder="Enter your email" required />
+                            </div>
+                            <div class="mb-3">
+                                <label asp-for="Password" class="form-label">Password:</label>
+                                <input asp-for="Password" type="password" class="form-control" placeholder="Enter your password" required />
+                            </div>
+                            <div class="d-grid gap-2">
+                                <button type="submit" class="btn btn-success">
+                                    <i class="bi bi-person-check"></i> Login
+                                </button>
+                            </div>
+                        </form>
+
+                        <hr />
+
+                        <div class="d-grid">
+                            <p class="text-muted text-center">Or sign in with:</p>
+                            <a asp-page="/Index" asp-page-handler="Google" class="btn btn-primary">
+                                <i class="bi bi-google"></i> Login with Google
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    }
+</div>

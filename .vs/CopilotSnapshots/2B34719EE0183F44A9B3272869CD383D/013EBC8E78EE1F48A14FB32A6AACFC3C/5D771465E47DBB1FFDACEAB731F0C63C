@@ -1,0 +1,154 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Net.Http;
+using System.Text.Json;
+using System.Threading.Tasks;
+using Microsoft.AspNetCore.Mvc;
+using Microsoft.AspNetCore.Mvc.RazorPages;
+using BusinessObjects;
+using Microsoft.AspNetCore.Authorization;
+using System.Security.Claims;
+
+namespace ASM1.Pages.NewsArticles
+{
+    [Authorize]
+    public class IndexModel : PageModel
+    {
+        private readonly HttpClient _httpClient;
+        private readonly string _apiBaseUrl;
+
+        public IndexModel(IHttpClientFactory httpClientFactory, IConfiguration configuration)
+        {
+            _httpClient = httpClientFactory.CreateClient();
+            _apiBaseUrl = configuration.GetValue<string>("ApiSettings:BaseUrl");
+        }
+
+        public IList<NewsArticle> NewsArticle { get; set; } = default!;
+        public PaginationInfo Pagination { get; set; } = new PaginationInfo();
+
+        [BindProperty(SupportsGet = true)]
+        public int CurrentPage { get; set; } = 1;
+
+        [BindProperty(SupportsGet = true)]
+        public int PageSize { get; set; } = 5;
+
+        public async Task OnGetAsync()
+        {
+            try
+            {
+                // Lấy thông tin user từ claims
+                var userIdClaim = User.FindFirst(ClaimTypes.NameIdentifier)?.Value;
+                var userRole = User.FindFirst(ClaimTypes.Role)?.Value;
+                
+                bool isAdmin = userRole == "ADMIN";
+                
+                if (isAdmin)
+                {
+                    // Admin thấy tất cả NewsArticle với phân trang
+                    await LoadPaginatedNewsArticles();
+                }
+                else
+                {
+                    // User chỉ thấy NewsArticle của mình với phân trang
+                    if (short.TryParse(userIdClaim, out short userId) && userId > 0)
+                    {
+                        await LoadPaginatedNewsArticlesByUser(userId);
+                    }
+                    else
+                    {
+                        // Nếu không parse được userIdClaim (admin từ config có ID = 0)
+                        NewsArticle = new List<NewsArticle>();
+                        Pagination = new PaginationInfo();
+                    }
+                }
+            }
+            catch (Exception ex)
+            {
+                // Log the exception
+                NewsArticle = new List<NewsArticle>();
+                Pagination = new PaginationInfo();
+                ModelState.AddModelError(string.Empty, "Error retrieving news articles. Please try again later.");
+            }
+        }
+
+        private async Task LoadPaginatedNewsArticles()
+        {
+            try
+            {
+                var response = await _httpClient.GetStringAsync(
+                    $"{_apiBaseUrl}/NewsArticles/Paginated?page={CurrentPage}&pageSize={PageSize}");
+                
+                var jsonDocument = JsonDocument.Parse(response);
+                var root = jsonDocument.RootElement;
+                
+                // Parse articles
+                var articlesJson = root.GetProperty("articles").GetRawText();
+                NewsArticle = JsonSerializer.Deserialize<List<NewsArticle>>(articlesJson, new JsonSerializerOptions
+                {
+                    PropertyNameCaseInsensitive = true
+                }) ?? new List<NewsArticle>();
+                
+                // Parse pagination info
+                Pagination = new PaginationInfo
+                {
+                    CurrentPage = root.GetProperty("currentPage").GetInt32(),
+                    PageSize = root.GetProperty("pageSize").GetInt32(),
+                    TotalCount = root.GetProperty("totalCount").GetInt32(),
+                    TotalPages = root.GetProperty("totalPages").GetInt32(),
+                    HasPreviousPage = root.GetProperty("hasPreviousPage").GetBoolean(),
+                    HasNextPage = root.GetProperty("hasNextPage").GetBoolean()
+                };
+            }
+            catch (Exception)
+            {
+                NewsArticle = new List<NewsArticle>();
+                Pagination = new PaginationInfo();
+            }
+        }
+
+        private async Task LoadPaginatedNewsArticlesByUser(short userId)
+        {
+            try
+            {
+                var response = await _httpClient.GetStringAsync(
+                    $"{_apiBaseUrl}/NewsArticles/ByUser/{userId}/Paginated?page={CurrentPage}&pageSize={PageSize}");
+                
+                var jsonDocument = JsonDocument.Parse(response);
+                var root = jsonDocument.RootElement;
+                
+                // Parse articles
+                var articlesJson = root.GetProperty("articles").GetRawText();
+                NewsArticle = JsonSerializer.Deserialize<List<NewsArticle>>(articlesJson, new JsonSerializerOptions
+                {
+                    PropertyNameCaseInsensitive = true
+                }) ?? new List<NewsArticle>();
+                
+                // Parse pagination info
+                Pagination = new PaginationInfo
+                {
+                    CurrentPage = root.GetProperty("currentPage").GetInt32(),
+                    PageSize = root.GetProperty("pageSize").GetInt32(),
+                    TotalCount = root.GetProperty("totalCount").GetInt32(),
+                    TotalPages = root.GetProperty("totalPages").GetInt32(),
+                    HasPreviousPage = root.GetProperty("hasPreviousPage").GetBoolean(),
+                    HasNextPage = root.GetProperty("hasNextPage").GetBoolean()
+                };
+            }
+            catch (Exception)
+            {
+                NewsArticle = new List<NewsArticle>();
+                Pagination = new PaginationInfo();
+            }
+        }
+
+        public class PaginationInfo
+        {
+            public int CurrentPage { get; set; } = 1;
+            public int PageSize { get; set; } = 5;
+            public int TotalCount { get; set; } = 0;
+            public int TotalPages { get; set; } = 0;
+            public bool HasPreviousPage { get; set; } = false;
+            public bool HasNextPage { get; set; } = false;
+        }
+    }
+}

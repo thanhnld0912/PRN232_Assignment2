@@ -1,0 +1,22 @@
+﻿@page
+@model ASM1.Pages.IndexModel
+@{
+    ViewData["Title"] = "Home page";
+}
+
+<div class="text-center">
+    <h1 class="display-4">Welcome to News Management</h1>
+
+    @if (User.Identity.IsAuthenticated)
+    {
+        <p>Welcome, @User.Identity.Name!</p>
+        <a asp-page="/Index" asp-page-handler="Logout" class="btn btn-warning">Logout</a>
+    }
+    else
+    {
+        <p>Please sign in to continue:</p>
+        <a asp-page="/Index" asp-page-handler="Google" class="btn btn-primary">
+            <i class="bi bi-google"></i> Login with Google
+        </a>
+    }
+</div>

@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "FuNewsManagementAPI\\FuNewsManagementAPI.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "ASM1\\ASM1.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

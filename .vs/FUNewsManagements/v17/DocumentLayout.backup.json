@@ -1,0 +1,595 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\FPT\\PRN232\\AS1\\AS1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3AA34443-95B0-459A-83DA-89D71361D5D9}|FuNewsManagementAPI\\FuNewsManagementAPI.csproj|e:\\fpt\\prn232\\as1\\as1\\funewsmanagementapi\\controllers\\tagscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3AA34443-95B0-459A-83DA-89D71361D5D9}|FuNewsManagementAPI\\FuNewsManagementAPI.csproj|solutionrelative:funewsmanagementapi\\controllers\\tagscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF60DFA3-84F8-4083-B8C6-37928C0F6CA8}|ASM1\\ASM1.csproj|e:\\fpt\\prn232\\as1\\as1\\asm1\\pages\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DF60DFA3-84F8-4083-B8C6-37928C0F6CA8}|ASM1\\ASM1.csproj|solutionrelative:asm1\\pages\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3AA34443-95B0-459A-83DA-89D71361D5D9}|FuNewsManagementAPI\\FuNewsManagementAPI.csproj|e:\\fpt\\prn232\\as1\\as1\\funewsmanagementapi\\controllers\\systemaccountscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3AA34443-95B0-459A-83DA-89D71361D5D9}|FuNewsManagementAPI\\FuNewsManagementAPI.csproj|solutionrelative:funewsmanagementapi\\controllers\\systemaccountscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3AA34443-95B0-459A-83DA-89D71361D5D9}|FuNewsManagementAPI\\FuNewsManagementAPI.csproj|e:\\fpt\\prn232\\as1\\as1\\funewsmanagementapi\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3AA34443-95B0-459A-83DA-89D71361D5D9}|FuNewsManagementAPI\\FuNewsManagementAPI.csproj|solutionrelative:funewsmanagementapi\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF60DFA3-84F8-4083-B8C6-37928C0F6CA8}|ASM1\\ASM1.csproj|e:\\fpt\\prn232\\as1\\as1\\asm1\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{DF60DFA3-84F8-4083-B8C6-37928C0F6CA8}|ASM1\\ASM1.csproj|solutionrelative:asm1\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3AA34443-95B0-459A-83DA-89D71361D5D9}|FuNewsManagementAPI\\FuNewsManagementAPI.csproj|e:\\fpt\\prn232\\as1\\as1\\funewsmanagementapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{3AA34443-95B0-459A-83DA-89D71361D5D9}|FuNewsManagementAPI\\FuNewsManagementAPI.csproj|solutionrelative:funewsmanagementapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF60DFA3-84F8-4083-B8C6-37928C0F6CA8}|ASM1\\ASM1.csproj|e:\\fpt\\prn232\\as1\\as1\\asm1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF60DFA3-84F8-4083-B8C6-37928C0F6CA8}|ASM1\\ASM1.csproj|solutionrelative:asm1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF60DFA3-84F8-4083-B8C6-37928C0F6CA8}|ASM1\\ASM1.csproj|e:\\fpt\\prn232\\as1\\as1\\asm1\\pages\\categories\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DF60DFA3-84F8-4083-B8C6-37928C0F6CA8}|ASM1\\ASM1.csproj|solutionrelative:asm1\\pages\\categories\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF60DFA3-84F8-4083-B8C6-37928C0F6CA8}|ASM1\\ASM1.csproj|e:\\fpt\\prn232\\as1\\as1\\asm1\\pages\\categories\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DF60DFA3-84F8-4083-B8C6-37928C0F6CA8}|ASM1\\ASM1.csproj|solutionrelative:asm1\\pages\\categories\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF60DFA3-84F8-4083-B8C6-37928C0F6CA8}|ASM1\\ASM1.csproj|e:\\fpt\\prn232\\as1\\as1\\asm1\\pages\\categories\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DF60DFA3-84F8-4083-B8C6-37928C0F6CA8}|ASM1\\ASM1.csproj|solutionrelative:asm1\\pages\\categories\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF60DFA3-84F8-4083-B8C6-37928C0F6CA8}|ASM1\\ASM1.csproj|e:\\fpt\\prn232\\as1\\as1\\asm1\\pages\\categories\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DF60DFA3-84F8-4083-B8C6-37928C0F6CA8}|ASM1\\ASM1.csproj|solutionrelative:asm1\\pages\\categories\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF60DFA3-84F8-4083-B8C6-37928C0F6CA8}|ASM1\\ASM1.csproj|e:\\fpt\\prn232\\as1\\as1\\asm1\\pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DF60DFA3-84F8-4083-B8C6-37928C0F6CA8}|ASM1\\ASM1.csproj|solutionrelative:asm1\\pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF60DFA3-84F8-4083-B8C6-37928C0F6CA8}|ASM1\\ASM1.csproj|e:\\fpt\\prn232\\as1\\as1\\asm1\\pages\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DF60DFA3-84F8-4083-B8C6-37928C0F6CA8}|ASM1\\ASM1.csproj|solutionrelative:asm1\\pages\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3AA34443-95B0-459A-83DA-89D71361D5D9}|FuNewsManagementAPI\\FuNewsManagementAPI.csproj|e:\\fpt\\prn232\\as1\\as1\\funewsmanagementapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3AA34443-95B0-459A-83DA-89D71361D5D9}|FuNewsManagementAPI\\FuNewsManagementAPI.csproj|solutionrelative:funewsmanagementapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99974C0C-9227-403A-B00E-9F9669628D86}|BusinessObjects\\BusinessObjects.csproj|e:\\fpt\\prn232\\as1\\as1\\businessobjects\\systemaccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{99974C0C-9227-403A-B00E-9F9669628D86}|BusinessObjects\\BusinessObjects.csproj|solutionrelative:businessobjects\\systemaccount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3AA34443-95B0-459A-83DA-89D71361D5D9}|FuNewsManagementAPI\\FuNewsManagementAPI.csproj|e:\\fpt\\prn232\\as1\\as1\\funewsmanagementapi\\funewsmanagementapi.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{3AA34443-95B0-459A-83DA-89D71361D5D9}|FuNewsManagementAPI\\FuNewsManagementAPI.csproj|solutionrelative:funewsmanagementapi\\funewsmanagementapi.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3AA34443-95B0-459A-83DA-89D71361D5D9}|FuNewsManagementAPI\\FuNewsManagementAPI.csproj|e:\\fpt\\prn232\\as1\\as1\\funewsmanagementapi\\controllers\\newsarticlescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3AA34443-95B0-459A-83DA-89D71361D5D9}|FuNewsManagementAPI\\FuNewsManagementAPI.csproj|solutionrelative:funewsmanagementapi\\controllers\\newsarticlescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3AA34443-95B0-459A-83DA-89D71361D5D9}|FuNewsManagementAPI\\FuNewsManagementAPI.csproj|e:\\fpt\\prn232\\as1\\as1\\funewsmanagementapi\\controllers\\categoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3AA34443-95B0-459A-83DA-89D71361D5D9}|FuNewsManagementAPI\\FuNewsManagementAPI.csproj|solutionrelative:funewsmanagementapi\\controllers\\categoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3AA34443-95B0-459A-83DA-89D71361D5D9}|FuNewsManagementAPI\\FuNewsManagementAPI.csproj|e:\\fpt\\prn232\\as1\\as1\\funewsmanagementapi\\controllers\\articlescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3AA34443-95B0-459A-83DA-89D71361D5D9}|FuNewsManagementAPI\\FuNewsManagementAPI.csproj|solutionrelative:funewsmanagementapi\\controllers\\articlescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98B78D3D-DBE0-48A4-AA89-79007B2534DA}|Services\\Services.csproj|e:\\fpt\\prn232\\as1\\as1\\services\\categoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{98B78D3D-DBE0-48A4-AA89-79007B2534DA}|Services\\Services.csproj|solutionrelative:services\\categoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98B78D3D-DBE0-48A4-AA89-79007B2534DA}|Services\\Services.csproj|e:\\fpt\\prn232\\as1\\as1\\services\\icategoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{98B78D3D-DBE0-48A4-AA89-79007B2534DA}|Services\\Services.csproj|solutionrelative:services\\icategoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F9C2AD3-34F4-4503-8867-EDD71E221E67}|Repositories\\Repositories.csproj|e:\\fpt\\prn232\\as1\\as1\\repositories\\categoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8F9C2AD3-34F4-4503-8867-EDD71E221E67}|Repositories\\Repositories.csproj|solutionrelative:repositories\\categoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F9C2AD3-34F4-4503-8867-EDD71E221E67}|Repositories\\Repositories.csproj|e:\\fpt\\prn232\\as1\\as1\\repositories\\icategoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8F9C2AD3-34F4-4503-8867-EDD71E221E67}|Repositories\\Repositories.csproj|solutionrelative:repositories\\icategoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E324250E-ED2C-4932-AE7D-0111735E07A1}|DataAccessObjects\\DataAccessObjects.csproj|e:\\fpt\\prn232\\as1\\as1\\dataaccessobjects\\categorydao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E324250E-ED2C-4932-AE7D-0111735E07A1}|DataAccessObjects\\DataAccessObjects.csproj|solutionrelative:dataaccessobjects\\categorydao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99974C0C-9227-403A-B00E-9F9669628D86}|BusinessObjects\\BusinessObjects.csproj|e:\\fpt\\prn232\\as1\\as1\\businessobjects\\newsarticle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{99974C0C-9227-403A-B00E-9F9669628D86}|BusinessObjects\\BusinessObjects.csproj|solutionrelative:businessobjects\\newsarticle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F9C2AD3-34F4-4503-8867-EDD71E221E67}|Repositories\\Repositories.csproj|e:\\fpt\\prn232\\as1\\as1\\repositories\\inewsarticlerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8F9C2AD3-34F4-4503-8867-EDD71E221E67}|Repositories\\Repositories.csproj|solutionrelative:repositories\\inewsarticlerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E324250E-ED2C-4932-AE7D-0111735E07A1}|DataAccessObjects\\DataAccessObjects.csproj|e:\\fpt\\prn232\\as1\\as1\\dataaccessobjects\\funewsmanagementcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E324250E-ED2C-4932-AE7D-0111735E07A1}|DataAccessObjects\\DataAccessObjects.csproj|solutionrelative:dataaccessobjects\\funewsmanagementcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF60DFA3-84F8-4083-B8C6-37928C0F6CA8}|ASM1\\ASM1.csproj|e:\\fpt\\prn232\\as1\\as1\\asm1\\pages\\newsarticles\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF60DFA3-84F8-4083-B8C6-37928C0F6CA8}|ASM1\\ASM1.csproj|solutionrelative:asm1\\pages\\newsarticles\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF60DFA3-84F8-4083-B8C6-37928C0F6CA8}|ASM1\\ASM1.csproj|e:\\fpt\\prn232\\as1\\as1\\asm1\\pages\\newsarticles\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DF60DFA3-84F8-4083-B8C6-37928C0F6CA8}|ASM1\\ASM1.csproj|solutionrelative:asm1\\pages\\newsarticles\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF60DFA3-84F8-4083-B8C6-37928C0F6CA8}|ASM1\\ASM1.csproj|e:\\fpt\\prn232\\as1\\as1\\asm1\\pages\\categories\\create.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF60DFA3-84F8-4083-B8C6-37928C0F6CA8}|ASM1\\ASM1.csproj|solutionrelative:asm1\\pages\\categories\\create.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 23,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:133:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:132:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{a5174402-226b-48da-aa5c-91376ed45871}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{c9c0ae26-aa77-11d2-b3f0-0000f87570ee}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0174dea2-fdbe-4ef1-8f99-c0beae78880f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "E:\\FPT\\PRN232\\AS1\\AS1\\ASM1\\Pages\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "ASM1\\Pages\\Shared\\_Layout.cshtml",
+              "ToolTip": "E:\\FPT\\PRN232\\AS1\\AS1\\ASM1\\Pages\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "ASM1\\Pages\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAHIAAAAAAAAAAAAUwIsAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-06T07:18:09.087Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "E:\\FPT\\PRN232\\AS1\\AS1\\FuNewsManagementAPI\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "FuNewsManagementAPI\\Controllers\\AuthController.cs",
+              "ToolTip": "E:\\FPT\\PRN232\\AS1\\AS1\\FuNewsManagementAPI\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "FuNewsManagementAPI\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAAIwFcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T06:58:00.745Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "SystemAccountsController.cs",
+              "DocumentMoniker": "E:\\FPT\\PRN232\\AS1\\AS1\\FuNewsManagementAPI\\Controllers\\SystemAccountsController.cs",
+              "RelativeDocumentMoniker": "FuNewsManagementAPI\\Controllers\\SystemAccountsController.cs",
+              "ToolTip": "E:\\FPT\\PRN232\\AS1\\AS1\\FuNewsManagementAPI\\Controllers\\SystemAccountsController.cs",
+              "RelativeToolTip": "FuNewsManagementAPI\\Controllers\\SystemAccountsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFUAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T03:43:59.104Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TagsController.cs",
+              "DocumentMoniker": "E:\\FPT\\PRN232\\AS1\\AS1\\FuNewsManagementAPI\\Controllers\\TagsController.cs",
+              "RelativeDocumentMoniker": "FuNewsManagementAPI\\Controllers\\TagsController.cs",
+              "ToolTip": "E:\\FPT\\PRN232\\AS1\\AS1\\FuNewsManagementAPI\\Controllers\\TagsController.cs",
+              "RelativeToolTip": "FuNewsManagementAPI\\Controllers\\TagsController.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAuwFYAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T03:44:05.575Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "E:\\FPT\\PRN232\\AS1\\AS1\\ASM1\\appsettings.json",
+              "RelativeDocumentMoniker": "ASM1\\appsettings.json",
+              "ToolTip": "E:\\FPT\\PRN232\\AS1\\AS1\\ASM1\\appsettings.json",
+              "RelativeToolTip": "ASM1\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-10T03:37:59.192Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\FPT\\PRN232\\AS1\\AS1\\ASM1\\Program.cs",
+              "RelativeDocumentMoniker": "ASM1\\Program.cs",
+              "ToolTip": "E:\\FPT\\PRN232\\AS1\\AS1\\ASM1\\Program.cs",
+              "RelativeToolTip": "ASM1\\Program.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T07:10:30.629Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "E:\\FPT\\PRN232\\AS1\\AS1\\ASM1\\Pages\\Categories\\Index.cshtml",
+              "RelativeDocumentMoniker": "ASM1\\Pages\\Categories\\Index.cshtml",
+              "ToolTip": "E:\\FPT\\PRN232\\AS1\\AS1\\ASM1\\Pages\\Categories\\Index.cshtml",
+              "RelativeToolTip": "ASM1\\Pages\\Categories\\Index.cshtml",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-06T07:10:28.441Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "E:\\FPT\\PRN232\\AS1\\AS1\\ASM1\\Pages\\Categories\\Edit.cshtml",
+              "RelativeDocumentMoniker": "ASM1\\Pages\\Categories\\Edit.cshtml",
+              "ToolTip": "E:\\FPT\\PRN232\\AS1\\AS1\\ASM1\\Pages\\Categories\\Edit.cshtml",
+              "RelativeToolTip": "ASM1\\Pages\\Categories\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-06T07:10:27.851Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "E:\\FPT\\PRN232\\AS1\\AS1\\ASM1\\Pages\\Categories\\Create.cshtml",
+              "RelativeDocumentMoniker": "ASM1\\Pages\\Categories\\Create.cshtml",
+              "ToolTip": "E:\\FPT\\PRN232\\AS1\\AS1\\ASM1\\Pages\\Categories\\Create.cshtml",
+              "RelativeToolTip": "ASM1\\Pages\\Categories\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-06T07:10:26.608Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "E:\\FPT\\PRN232\\AS1\\AS1\\FuNewsManagementAPI\\appsettings.json",
+              "RelativeDocumentMoniker": "FuNewsManagementAPI\\appsettings.json",
+              "ToolTip": "E:\\FPT\\PRN232\\AS1\\AS1\\FuNewsManagementAPI\\appsettings.json",
+              "RelativeToolTip": "FuNewsManagementAPI\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-19T12:12:56.516Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "E:\\FPT\\PRN232\\AS1\\AS1\\ASM1\\Pages\\Categories\\Delete.cshtml",
+              "RelativeDocumentMoniker": "ASM1\\Pages\\Categories\\Delete.cshtml",
+              "ToolTip": "E:\\FPT\\PRN232\\AS1\\AS1\\ASM1\\Pages\\Categories\\Delete.cshtml",
+              "RelativeToolTip": "ASM1\\Pages\\Categories\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-06T07:10:25.98Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "E:\\FPT\\PRN232\\AS1\\AS1\\ASM1\\Pages\\Index.cshtml",
+              "RelativeDocumentMoniker": "ASM1\\Pages\\Index.cshtml",
+              "ToolTip": "E:\\FPT\\PRN232\\AS1\\AS1\\ASM1\\Pages\\Index.cshtml",
+              "RelativeToolTip": "ASM1\\Pages\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-06T07:10:19.384Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Error.cshtml",
+              "DocumentMoniker": "E:\\FPT\\PRN232\\AS1\\AS1\\ASM1\\Pages\\Error.cshtml",
+              "RelativeDocumentMoniker": "ASM1\\Pages\\Error.cshtml",
+              "ToolTip": "E:\\FPT\\PRN232\\AS1\\AS1\\ASM1\\Pages\\Error.cshtml",
+              "RelativeToolTip": "ASM1\\Pages\\Error.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-06T07:10:19.636Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "FuNewsManagementAPI.http",
+              "DocumentMoniker": "E:\\FPT\\PRN232\\AS1\\AS1\\FuNewsManagementAPI\\FuNewsManagementAPI.http",
+              "RelativeDocumentMoniker": "FuNewsManagementAPI\\FuNewsManagementAPI.http",
+              "ToolTip": "E:\\FPT\\PRN232\\AS1\\AS1\\FuNewsManagementAPI\\FuNewsManagementAPI.http",
+              "RelativeToolTip": "FuNewsManagementAPI\\FuNewsManagementAPI.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2025-11-06T07:02:50.78Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "SystemAccount.cs",
+              "DocumentMoniker": "E:\\FPT\\PRN232\\AS1\\AS1\\BusinessObjects\\SystemAccount.cs",
+              "RelativeDocumentMoniker": "BusinessObjects\\SystemAccount.cs",
+              "ToolTip": "E:\\FPT\\PRN232\\AS1\\AS1\\BusinessObjects\\SystemAccount.cs",
+              "RelativeToolTip": "BusinessObjects\\SystemAccount.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T03:54:03.698Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\FPT\\PRN232\\AS1\\AS1\\FuNewsManagementAPI\\Program.cs",
+              "RelativeDocumentMoniker": "FuNewsManagementAPI\\Program.cs",
+              "ToolTip": "E:\\FPT\\PRN232\\AS1\\AS1\\FuNewsManagementAPI\\Program.cs",
+              "RelativeToolTip": "FuNewsManagementAPI\\Program.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAwwBAAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T12:38:10.139Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "NewsArticlesController.cs",
+              "DocumentMoniker": "E:\\FPT\\PRN232\\AS1\\AS1\\FuNewsManagementAPI\\Controllers\\NewsArticlesController.cs",
+              "RelativeDocumentMoniker": "FuNewsManagementAPI\\Controllers\\NewsArticlesController.cs",
+              "ToolTip": "E:\\FPT\\PRN232\\AS1\\AS1\\FuNewsManagementAPI\\Controllers\\NewsArticlesController.cs",
+              "RelativeToolTip": "FuNewsManagementAPI\\Controllers\\NewsArticlesController.cs",
+              "ViewState": "AgIAAHsAAAAAAAAAAAAAwIwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T03:30:31.513Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "CategoriesController.cs",
+              "DocumentMoniker": "E:\\FPT\\PRN232\\AS1\\AS1\\FuNewsManagementAPI\\Controllers\\CategoriesController.cs",
+              "RelativeDocumentMoniker": "FuNewsManagementAPI\\Controllers\\CategoriesController.cs",
+              "ToolTip": "E:\\FPT\\PRN232\\AS1\\AS1\\FuNewsManagementAPI\\Controllers\\CategoriesController.cs",
+              "RelativeToolTip": "FuNewsManagementAPI\\Controllers\\CategoriesController.cs",
+              "ViewState": "AgIAAEQAAAAAAAAAAAAAAFEAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T03:30:19.716Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ArticlesController.cs",
+              "DocumentMoniker": "E:\\FPT\\PRN232\\AS1\\AS1\\FuNewsManagementAPI\\Controllers\\ArticlesController.cs",
+              "RelativeDocumentMoniker": "FuNewsManagementAPI\\Controllers\\ArticlesController.cs",
+              "ToolTip": "E:\\FPT\\PRN232\\AS1\\AS1\\FuNewsManagementAPI\\Controllers\\ArticlesController.cs",
+              "RelativeToolTip": "FuNewsManagementAPI\\Controllers\\ArticlesController.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAuwB0AAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T05:42:42.527Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "ICategoryService.cs",
+              "DocumentMoniker": "E:\\FPT\\PRN232\\AS1\\AS1\\Services\\ICategoryService.cs",
+              "RelativeDocumentMoniker": "Services\\ICategoryService.cs",
+              "ToolTip": "E:\\FPT\\PRN232\\AS1\\AS1\\Services\\ICategoryService.cs",
+              "RelativeToolTip": "Services\\ICategoryService.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAUwA0AAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T02:16:07.891Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "CategoryService.cs",
+              "DocumentMoniker": "E:\\FPT\\PRN232\\AS1\\AS1\\Services\\CategoryService.cs",
+              "RelativeDocumentMoniker": "Services\\CategoryService.cs",
+              "ToolTip": "E:\\FPT\\PRN232\\AS1\\AS1\\Services\\CategoryService.cs",
+              "RelativeToolTip": "Services\\CategoryService.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAqwCwAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T02:16:17.168Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "CategoryRepository.cs",
+              "DocumentMoniker": "E:\\FPT\\PRN232\\AS1\\AS1\\Repositories\\CategoryRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\CategoryRepository.cs",
+              "ToolTip": "E:\\FPT\\PRN232\\AS1\\AS1\\Repositories\\CategoryRepository.cs",
+              "RelativeToolTip": "Repositories\\CategoryRepository.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAqwCIAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T01:55:50.4Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "ICategoryRepository.cs",
+              "DocumentMoniker": "E:\\FPT\\PRN232\\AS1\\AS1\\Repositories\\ICategoryRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\ICategoryRepository.cs",
+              "ToolTip": "E:\\FPT\\PRN232\\AS1\\AS1\\Repositories\\ICategoryRepository.cs",
+              "RelativeToolTip": "Repositories\\ICategoryRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T01:58:04.244Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "CategoryDAO.cs",
+              "DocumentMoniker": "E:\\FPT\\PRN232\\AS1\\AS1\\DataAccessObjects\\CategoryDAO.cs",
+              "RelativeDocumentMoniker": "DataAccessObjects\\CategoryDAO.cs",
+              "ToolTip": "E:\\FPT\\PRN232\\AS1\\AS1\\DataAccessObjects\\CategoryDAO.cs",
+              "RelativeToolTip": "DataAccessObjects\\CategoryDAO.cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAIBQwEQAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-06T01:47:07.321Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "INewsArticleRepository.cs",
+              "DocumentMoniker": "E:\\FPT\\PRN232\\AS1\\AS1\\Repositories\\INewsArticleRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\INewsArticleRepository.cs",
+              "ToolTip": "E:\\FPT\\PRN232\\AS1\\AS1\\Repositories\\INewsArticleRepository.cs",
+              "RelativeToolTip": "Repositories\\INewsArticleRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T05:56:07.189Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "NewsArticle.cs",
+              "DocumentMoniker": "E:\\FPT\\PRN232\\AS1\\AS1\\BusinessObjects\\NewsArticle.cs",
+              "RelativeDocumentMoniker": "BusinessObjects\\NewsArticle.cs",
+              "ToolTip": "E:\\FPT\\PRN232\\AS1\\AS1\\BusinessObjects\\NewsArticle.cs",
+              "RelativeToolTip": "BusinessObjects\\NewsArticle.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAywBkAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T05:47:46.752Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "FuNewsManagementContext.cs",
+              "DocumentMoniker": "E:\\FPT\\PRN232\\AS1\\AS1\\DataAccessObjects\\FuNewsManagementContext.cs",
+              "RelativeDocumentMoniker": "DataAccessObjects\\FuNewsManagementContext.cs",
+              "ToolTip": "E:\\FPT\\PRN232\\AS1\\AS1\\DataAccessObjects\\FuNewsManagementContext.cs",
+              "RelativeToolTip": "DataAccessObjects\\FuNewsManagementContext.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAIwDQAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T03:54:19.482Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Create.cshtml.cs",
+              "DocumentMoniker": "E:\\FPT\\PRN232\\AS1\\AS1\\ASM1\\Pages\\Categories\\Create.cshtml.cs",
+              "RelativeDocumentMoniker": "ASM1\\Pages\\Categories\\Create.cshtml.cs",
+              "ToolTip": "E:\\FPT\\PRN232\\AS1\\AS1\\ASM1\\Pages\\Categories\\Create.cshtml.cs",
+              "RelativeToolTip": "ASM1\\Pages\\Categories\\Create.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwA8AAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-10T03:36:03.782Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Index.cshtml.cs",
+              "DocumentMoniker": "E:\\FPT\\PRN232\\AS1\\AS1\\ASM1\\Pages\\NewsArticles\\Index.cshtml.cs",
+              "RelativeDocumentMoniker": "ASM1\\Pages\\NewsArticles\\Index.cshtml.cs",
+              "ToolTip": "E:\\FPT\\PRN232\\AS1\\AS1\\ASM1\\Pages\\NewsArticles\\Index.cshtml.cs",
+              "RelativeToolTip": "ASM1\\Pages\\NewsArticles\\Index.cshtml.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAIwBYAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T01:46:46.547Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "E:\\FPT\\PRN232\\AS1\\AS1\\ASM1\\Pages\\NewsArticles\\Index.cshtml",
+              "RelativeDocumentMoniker": "ASM1\\Pages\\NewsArticles\\Index.cshtml",
+              "ToolTip": "E:\\FPT\\PRN232\\AS1\\AS1\\ASM1\\Pages\\NewsArticles\\Index.cshtml",
+              "RelativeToolTip": "ASM1\\Pages\\NewsArticles\\Index.cshtml",
+              "ViewState": "AgIAAEsAAAAAAAAAAIBZwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-08T01:46:43.974Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:3:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
